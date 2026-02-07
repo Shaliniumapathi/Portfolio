@@ -1,0 +1,17 @@
+[
+    {
+      "id": 1,
+      "thumb": "e-commerce.jpg",
+      "thumbFull": "1-full.jpg",
+      "tags": ["React", "E-commerce", "Frontend"],
+      "title": "E-commerce Website using React JS"
+    },
+    {
+       "id": 2,
+        "thumb": "instagram-clone.avif",
+        "thumbFull": "2-full.jpg",
+        "tags": ["Software", "Mobile"],
+        "title": "Instagram Clone"
+    }
+    
+]

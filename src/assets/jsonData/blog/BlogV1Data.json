@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "thumb": "vasan.JPG",
+        "tag": "website",
+        "title": "Vasan Industries",
+        "animationDelay": "100ms",
+        "url": "https://vasanindustries.com/"
+    },
+    {
+        "id": 2,
+        "thumb": "inj.JPG",
+        "tag": "website",
+        "title": "INJ Exports",
+        "animationDelay": "200ms",
+        "url": "https://injexports.com/"
+    }
+    
+]

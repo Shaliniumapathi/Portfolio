@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "activeClass": "",
+        "icon": "1.png",
+        "title": "web development",
+        "text": "We provide modern and responsive web development solutions tailored to business needs.",
+        "btnText": "Read More",
+        "delay": "100ms"
+    },
+    {
+        "id": 2,
+        "activeClass": "active",
+        "icon": "2.png",
+        "title": "Frontend Development",
+        "text": "I build responsive and interactive user interfaces using modern frontend technologies like React.",
+        "btnText": "Read More",
+        "delay": "200ms"
+    },
+    {
+        "id": 3,
+        "activeClass": "",
+        "icon": "3.png",
+        "title": "Website Maintenance & Optimization",
+        "text": "I provide ongoing maintenance and optimization services to keep your website running smoothly and efficiently.",
+        "btnText": "Read More",
+        "delay": "400ms"
+    }
+    
+]
